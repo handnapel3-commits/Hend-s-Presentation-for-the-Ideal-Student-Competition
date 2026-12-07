@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>هند نبيه محمد | ملف الطالبة المثالية</title>
+    <link rel="icon" href="images/2.jpeg">
+    <!-- ربط ملف الـ CSS داخل فولدر css -->
+    <link rel="stylesheet" href="css/sryle.css">
+</head>
+<body class="hend-portfolio">
+
+    <!-- الشريط العلوي (Navbar) -->
+    <nav class="top-nav">
+        <div class="brand">
+            <span class="brand-icon">👑</span>
+            <span class="brand-text">هند نبيه محمد</span>
+        </div>
+        <div class="nav-buttons">
+            <button class="action-btn" onclick="toggleTheme()" id="themeBtn">🌙 مظهر ليلي</button>
+            <button class="action-btn primary-btn" onclick="window.print()">🖨️ طباعة الملف</button>
+        </div>
+    </nav>
+
+    <!-- قسم البداية والغلاف (Hero Section) -->
+    <header class="hero-section">
+        <!-- صورة الغلاف بالعرض (صورتك مع الجيش) -->
+        <div class="hero-cover">
+            <img src="images/2.jpeg" alt="هند نبيه - صورة الغلاف">
+            <div class="cover-overlay"></div>
+            <div class="hero-tag">✨ مرشحة مسابقة الطالب المثالي 2026</div>
+        </div>
+
+        <!-- بيانات البروفايل -->
+        <div class="hero-profile">
+            <div class="profile-ring">
+                <!-- صورتك الشخصية -->
+                <img src="images/1.jpeg" alt="هند نبيه محمد">
+            </div>
+            <div class="profile-info">
+                <h1>هند نبيه محمد محمد</h1>
+                <p class="subtitle">طالبة بالصف الثاني الثانوي (نظام البكالوريا) • مدرسة أبو رواش الثانوية المشتركة</p>
+                <div class="badges-row">
+                    <span class="soft-badge">📖 خاتمة للقرآن ومُجازة بالقراءات</span>
+                    <span class="soft-badge">💻 مبرمجة مواقع معتمدة</span>
+                    <span class="soft-badge">🥋 بطلة كونغ فو</span>
+                    <span class="soft-badge">🎖️ قيادة طلابية</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- المحتوى الرئيسي -->
+    <main class="container">
+        
+        <!-- رسالة الترحيب الأنيقة -->
+        <section class="welcome-card">
+            <div class="quote-icon">❝</div>
+            <div class="welcome-content">
+                <h3>كلمة للجنة التحكيم الموقرة</h3>
+                <p>
+                    السلام عليكم ورحمة الله وبركاته.. أتشرف بوجودي معكم اليوم في مسابقة الطالب المثالي. سواء حالفني الفوز أو لا، يكفيني شرف التجربة والتعرف على نماذج مشرفة. كل خطوة نجاح في مسيرتي هي بفضل الله أولاً، ثم دعم والدي ووالدتي اللذين لهما الفضل الأكبر في حياتي.
+                </p>
+            </div>
+        </section>
+
+        <!-- أزرار الفلترة العصرية -->
+        <div class="filter-bar">
+            <button class="filter-pill active" onclick="filterTimeline('all', this)">✨ كل المحطات</button>
+            <button class="filter-pill" onclick="filterTimeline('childhood', this)">🌸 البدايات والرياضة</button>
+            <button class="filter-pill" onclick="filterTimeline('quran', this)">📖 القرآن والقراءات</button>
+            <button class="filter-pill" onclick="filterTimeline('study', this)">🎓 التفوق الدراسي</button>
+            <button class="filter-pill" onclick="filterTimeline('tech', this)">💻 البرمجة والقيادة</button>
+        </div>
+
+        <!-- الخط الزمني للإنجازات (من الأقدم للأحدث) -->
+        <section class="timeline-wrapper">
+            
+            <!-- 1. الحضانة -->
+            <div class="timeline-item" data-category="childhood">
+                <div class="timeline-dot">🧸</div>
+                <div class="timeline-card">
+                    <div class="card-top">
+                        <span class="time-label">مرحلة الطفولة • حضانة المستقبل</span>
+                        <span class="category-chip pink">بداية التميز</span>
+                    </div>
+                    <h3>نجمة حضانة المستقبل</h3>
+                    <p>بدأت رحلة التميز من الصغر في <strong>حضانة المستقبل</strong>، وكنت معروفة إني <strong>أشطر وأميز وأشيك بنت في الحضانة</strong> 🌸، ومن هنا اتزرع جوايا حب النظام والثقة بالنفس والظهور بأفضل صورة دايماً.</p>
+                </div>
+            </div>
+
+            <!-- 2. الرياضة -->
+            <div class="timeline-item" data-category="childhood">
+                <div class="timeline-dot">🥋</div>
+                <div class="timeline-card">
+                    <div class="card-top">
+                        <span class="time-label">منذ سن 10 سنوات • أكاديمية صقور الصحراء</span>
+                        <span class="category-chip gold">تفوق رياضي</span>
+                    </div>
+                    <h3>بطلة الكونغ فو والسباحة</h3>
+                    <p>بدأت ممارسة رياضة <strong>الكونغ فو</strong> وأنا عندي 10 سنين، وبفضل الإصرار والتدريب حققت <strong>المركز الأول والميدالية الذهبية</strong> في بطولة الكونغ فو (أسلوب الساندا) 🥇، بجانب ممارستي المنتظمة لرياضة <strong>السباحة</strong> 🏊‍♀️.</p>
+                </div>
+            </div>
+
+            <!-- 3. القرآن الكريم 2022 - 2023 -->
+            <div class="timeline-item" data-category="quran">
+                <div class="timeline-dot">📖</div>
+                <div class="timeline-card">
+                    <div class="card-top">
+                        <span class="time-label">2022 - 2023 • مركز شباب أبو رواش</span>
+                        <span class="category-chip teal">رحلة القرآن</span>
+                    </div>
+                    <h3>خطوات ثابتة في حفظ كتاب الله</h3>
+                    <ul>
+                        <li><strong>2022:</strong> التفوق في مستوى <strong>10 أجزاء</strong> بمركز شباب أبو رواش (شهادة تقدير + جائزة مالية).</li>
+                        <li><strong>2023:</strong> المشاركة في مسابقة <strong>15 جزء</strong> على مستوى القرية بحضور الشيخ سليم والشيخ محمد عبد الحليم ومشايخ أبو رواش.</li>
+                        <li><strong>5/9/2023:</strong> الفوز بـ <strong>المركز الأول لمدة عامين متتاليين</strong> في مسابقة <strong>د. سعيد حساسين</strong> والحصول على درع ختم القرآن الكريم ودرع زجاجي.</li>
+                    </ul>
+                </div>
+            </div>
+                        <!-- 4. عام التتويج والإجازات 2024 -->
+            <div class="timeline-item" data-category="quran">
+                <div class="timeline-dot">👑</div>
+                <div class="timeline-card">
+                    <div class="card-top">
+                        <span class="time-label">29/11/2024 • ختم القرآن والإجازات</span>
+                        <span class="category-chip gold">أسعد يوم في حياتي</span>
+                    </div>
+                    <h3>ختم القرآن الكريم والإجازات بالسند المتصل</h3>
+                    <p>بفضل الله أتممت <strong>ختم القرآن الكريم كاملاً</strong> على يد فضيلة <strong>الشيخ محمد عبد الوهاب الفقي</strong>:</p>
+                    <ul>
+                        <li>إجازة في قراءة <strong>حفص عن عاصم وتكملتها شعبة</strong> + شهادة ودرع الإجازة.</li>
+                        <li>إجازة في قراءة <strong>ابن كثير (البزي وقنبل)</strong>، وإجازة في متني <strong>تحفة الأطفال والمقدمة الجزرية</strong> مع شجرة الإسناد.</li>
+                        <li>تقدير <strong>"ممتاز" لمدة 4 سنوات متتالية</strong> في مسابقة <strong>دار آل إبراهيم للقراءات العشر</strong> (منها 1446 هـ).</li>
+                        <li>المركز الأول بمركز شباب أبو رواش (ختم القرآن - توقيع أ. أيمن مصباح الفيل)، وتقدير ممتاز في مسابقة <strong>الماهر بالقرآن</strong>، وشهادة تقدير من <strong>مسجد صلاح الدين</strong> (19 رمضان 1445 هـ)، وتكريم <strong>الشيخ سعيد العقباوي</strong> رحمه الله.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 5. المرحلة الإعدادية -->
+            <div class="timeline-item" data-category="study">
+                <div class="timeline-dot">🎓</div>
+                <div class="timeline-card">
+                    <div class="card-top">
+                        <span class="time-label">2023 - 2025 • مدرسة الإيمان للتعليم الأساسي</span>
+                        <span class="category-chip purple">تفوق الإعدادية</span>
+                    </div>
+                    <h3>القيادة الطلابية والدرجات النهائية</h3>
+                    <ul>
+                        <li><strong>القيادة:</strong> شغلت منصب <strong>الأمين المساعد لاتحاد الطلاب</strong> على مستوى إدارة كرداسة، وفزت بشهادة تقدير في <strong>مسابقة الوعي القومي</strong> (27/12/2023).</li>
+                        <li><strong>26/7/2024:</strong> الحصول على <strong>المركز الأول مكرر</strong> على مستوى المدرسة بشهادة معتمدة من <strong>أكاديمية ستيم (STEM)</strong>.</li>
+                        <li><strong>مسابقة "الحلم":</strong> المركز الأول ودرع التفوق مع فريقي من <strong>أكاديمية نور</strong> في المسابقة الشاملة لكل المواد.</li>
+                        <li><strong>11/2/2025:</strong> المركز السادس على المدرسة (الترم الأول) والمركز السابع (نهاية العام) بتكريم من أكاديمية نور.</li>
+                        <li><strong>الدرجات النهائية:</strong> الدرجة النهائية في الإنجليزية (أ. أيمن أبو العز)، الدراسات (أ. عبد المنعم محمد)، والتميز في الفرنسية (مستر عبد الحميد حامد)، وتكريم <strong>3 مرات متتالية</strong> من سنتر الجامعة التعليمي.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 6. أولى ثانوي والبرمجة -->
+            <div class="timeline-item" data-category="tech">
+                <div class="timeline-dot">💻</div>
+                <div class="timeline-card">
+                    <div class="card-top">
+                        <span class="time-label">2025 • مدرسة أبو رواش الثانوية المشتركة</span>
+                        <span class="category-chip teal">البرمجة وأولى ثانوي</span>
+                    </div>
+                    <h3>التفوق العلمي وعالم تطوير المواقع</h3>
+                    <ul>
+                        <li><strong>29/8/2025:</strong> تحقيق <strong>المركز السابع على مستوى المدرسة</strong> بمجموع <strong>520 درجة</strong> وتكريم من أ. وليد عبد الناصر وأكاديمية "سن".</li>
+                        <li>تكريم خاص للتفوق في <strong>اللغة الفرنسية</strong> (مسيو محمود عبد العاطي) و<strong>العلوم المتكاملة</strong> (مايسترو أحمد عبد الرحمن).</li>
+                        <li><strong>عالم البرمجة:</strong> دراسة تطوير المواقع في أكبر أكاديمية في مصر، واجتياز اختبار <strong>TOFAS</strong> العالمي بنسبة <strong>95%</strong> والحصول على <strong>شهادتين معتمدتين من شركة SPRIX اليابانية</strong>.</li>
+                        <li><strong>30/8/2024:</strong> الدرجة النهائية وجائزة مالية في كورس اللغة الإنجليزية (أ. أيمن).</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 7. تانية ثانوي والعمل العام -->
+            <div class="timeline-item" data-category="tech">
+                <div class="timeline-dot">🤝</div>
+                <div class="timeline-card">
+                    <div class="card-top">
+                        <span class="time-label">2025 / 2026 • الصف الثاني الثانوي (بكالوريا)</span>
+                        <span class="category-chip pink">الحاضر والمستقبل</span>
+                    </div>
+                    <h3>العمل التطوعي، الندوات، والزيارات الميدانية</h3>
+                    <ul>
+                        <li><strong>القيادة:</strong> تحقيق <strong>المركز الثاني على مستوى إدارة كرداسة</strong> مع المكتب التنفيذي في دوري المكاتب التنفيذية (تكريم مستر محمد غريب ومس منى محمود).</li>
+                        <li><strong>العمل التنظيمي:</strong> المشاركة في <strong>غرفة عمليات الثانوية العامة (2025/2026)</strong> بشهادة تقدير.</li>
+                        <li><strong>المبادرات والندوات:</strong> المشاركة في مبادرة <strong>"مسارك حياة"</strong> (بشهادة من الإعلامي عبد الله عبد الرحمن)، تقديم ندوات <strong>"مكافحة التنمر"</strong> و<strong>"اكتشف نفسك"</strong>، وحضور ندوة بمدرسة أبو رواش الصناعية، والمشاركة في الإذاعة المدرسية.</li>
+                        <li><strong>الزيارات الميدانية:</strong> زيارة <strong>العاصمة الإدارية الجديدة</strong>، <strong>جامعة القاهرة</strong>، <strong>كلية الفنون الجميلة</strong>، و<strong>معرض ICT الدولي</strong>.</li>
+                    </ul>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- الفوتر -->
+    <footer class="portfolio-footer">
+        <p>صُمم وبُرمج بكل حب وشغف بواسطة: <strong>هند نبيه محمد محمد</strong> ✨ © 2026</p>
+    </footer>
+
+    <!-- ربط ملف الـ JS داخل فولدر js -->
+    <script src="js/script.js"></script>
+</body>
+</html>
